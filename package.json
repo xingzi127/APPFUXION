@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.7",
+    "papaparse": "^5.7.1"
+  },
+  "devDependencies": {
+    "@types/papaparse": "^5.5.2"
+  }
+}
